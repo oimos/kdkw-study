@@ -1,0 +1,30 @@
+paths:
+  input_csv: "data/input.csv"
+  output_csv: "data/output_phase1.csv"
+  report_json: "data/tag_frequency_report.json"
+  evaluation_json: "data/evaluation_report.json"
+
+openai:
+  model: "gpt-4o-mini"
+  max_tokens: 300
+
+processing:
+  batch_size: 2
+  max_concurrent_requests: 2
+  max_retries: 1
+  retry_base_delay: 0.2
+
+logging:
+  level: "DEBUG"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+evaluation:
+  enabled: false
+
+graph:
+  enabled: false
+
+convergence:
+  series:
+    enabled: false
+
